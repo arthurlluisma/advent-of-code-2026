@@ -12,7 +12,7 @@ Idea:
             - Increment square count by 1
 
 Possible transformations:
-- For each coord:
+- For each coord: # Iteratively shift until you repeat the original coord
     - Shift top left 1 RIGHT
     - Shift top right 1 DOWN
     - Shift bot left 1 UP
