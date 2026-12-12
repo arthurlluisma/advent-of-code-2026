@@ -14,8 +14,6 @@ map<char, map<char, int>> dist = {
 
 int main() {
     cin.tie(0)->sync_with_stdio(0);
-    map<int, int> m;
-
     ifstream file("2.txt");
     if (!file) {
         cout << "Could not open input file" << "\n";
